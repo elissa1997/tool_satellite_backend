@@ -1,0 +1,1 @@
+*/15 * * * * node /app/src/remoteSensing.js

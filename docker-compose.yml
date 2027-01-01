@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  nsmc-cron:
+    build: .
+    container_name: nsmc-cron
+    volumes:
+      - /opt/web/cdn/tool/remoteSensing:/data/remoteSensing
+    restart: unless-stopped
